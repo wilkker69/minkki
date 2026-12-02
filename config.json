@@ -1,14 +1,12 @@
 {
   "launcher": {
-    "latest": "0.1.8",
+    "latest": "0.1.9",
     "minimum": "0.1.0",
     "notes": [
-      "Temas refeitos com degradê e 6 temas novos (Aurora, Crepúsculo, Nether, End, Neon, Café)",
-      "Novo fundo Degradê",
-      "Mais organizações da lista: Tabela, Por pasta e Ícones"
+      "Versões do MinkClient no Java 25 agora abrem pelo PcM Launcher"
     ],
-    "downloadUrl": "https://github.com/wilkker69/pcm-launcher-releases/releases/download/v0.1.8/PcM-Launcher-0.1.8-setup.exe",
-    "sha256": "b947becceb0743d75071650dbd1decce3d756a48e64e2c59787ab3562fbd0f8f"
+    "downloadUrl": "https://github.com/wilkker69/pcm-launcher-releases/releases/download/v0.1.9/PcM-Launcher-0.1.9-setup.exe",
+    "sha256": "bbf2c6a1fec7555c1f486d513b125661fcdb1b93b7a9210bb79a60e4c07c0ee7"
   },
   "sponsors": [],
   "popup": null
