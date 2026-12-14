@@ -1,12 +1,13 @@
 {
   "launcher": {
-    "latest": "0.1.9",
+    "latest": "0.1.10",
     "minimum": "0.1.0",
     "notes": [
-      "Versões do MinkClient no Java 25 agora abrem pelo PcM Launcher"
+      "Dá para abrir o mesmo Minecraft em duas contas ao mesmo tempo",
+      "Corrigido o erro \"arquivo em uso\" ao abrir um Minecraft que já estava aberto"
     ],
-    "downloadUrl": "https://github.com/wilkker69/pcm-launcher-releases/releases/download/v0.1.9/PcM-Launcher-0.1.9-setup.exe",
-    "sha256": "bbf2c6a1fec7555c1f486d513b125661fcdb1b93b7a9210bb79a60e4c07c0ee7"
+    "downloadUrl": "https://github.com/wilkker69/pcm-launcher-releases/releases/download/v0.1.10/PcM-Launcher-0.1.10-setup.exe",
+    "sha256": "cc66382434ce716f7febf7e2954524f6c2e1fb1fc878a84a3f41fccddbbe02f6"
   },
   "sponsors": [],
   "popup": null
