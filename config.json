@@ -1,13 +1,13 @@
 {
   "launcher": {
-    "latest": "0.1.10",
+    "latest": "0.2.0",
     "minimum": "0.1.0",
     "notes": [
-      "Dá para abrir o mesmo Minecraft em duas contas ao mesmo tempo",
-      "Corrigido o erro \"arquivo em uso\" ao abrir um Minecraft que já estava aberto"
+      "O PcM Launcher agora se chama Minkki",
+      "Suas contas, perfis e jogos continuam iguais"
     ],
-    "downloadUrl": "https://github.com/wilkker69/pcm-launcher-releases/releases/download/v0.1.10/PcM-Launcher-0.1.10-setup.exe",
-    "sha256": "cc66382434ce716f7febf7e2954524f6c2e1fb1fc878a84a3f41fccddbbe02f6"
+    "downloadUrl": "https://github.com/wilkker69/minkki/releases/download/v0.2.0/Minkki-0.2.0-setup.exe",
+    "sha256": "c2c4e704a6faef9001f3958a7d0b6c273016096e81f8d1e0decbfc7aa21d0ccf"
   },
   "sponsors": [],
   "popup": null
